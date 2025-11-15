@@ -1,0 +1,62 @@
+body{
+     text-align: center;
+
+}
+.playgroup{
+     width: 100%;
+     margin: 50px auto;
+     padding: 50px;
+     border: 2px solid #ccc;
+     border-radius: 20px;
+     position: inherit;
+}
+
+.A{
+    background-color: #bfbad7;
+    width: 400px;
+    height: 200px;
+     border-radius: 10px;
+     position: static;
+   box-shadow: rgba(0, 0, 0, 0.2) 0px 60px 40px -7px;
+}
+
+.B{
+     background-color: #c2e4d5;
+    width: 400px;
+    height: 200px;
+     border-radius: 10px;
+    position: relative;
+    left: 20px;
+     box-shadow: rgba(0, 0, 0, 0.2) 0px 60px 40px -7px;
+
+}
+
+.C{
+    background-color: #b4dff0;
+    width: 400px;
+    height: 200px;
+     border-radius: 10px;
+     position: sticky;
+     top: 0;
+     box-shadow: rgba(0, 0, 0, 0.2) 0px 60px 40px -7px;
+}
+
+.D{
+    background-color: #f8ceae;
+    width: 400px;
+    height: 200px;
+     border-radius: 10px;
+     position: absolute;
+     top: 0;
+     right: 0;
+     box-shadow: rgba(0, 0, 0, 0.2) 0px 60px 40px -7px;
+}
+
+.E{
+    background-color: #f4b1ab;
+    width: 400px;
+    height: 200px;
+     border-radius: 10px;
+     position: fixed; bottom: 10px; right: 10px;
+     box-shadow: rgba(0, 0, 0, 0.2) 0px 60px 40px -7px; 
+}
